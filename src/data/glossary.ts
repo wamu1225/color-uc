@@ -8,7 +8,7 @@ export interface Term {
   id: string;
   term: string;
   explanation: string;
-  level: '基礎' | '頻出' | '応用';
+  level: '基礎' | '重要' | '応用';
   relatedTerms?: string[];
 }
 
@@ -24,7 +24,7 @@ export const glossary: Record<string, Term> = {
     id: 'tone',
     term: 'トーン（色調）',
     explanation: '明度と彩度をまとめてとらえた「色の調子」。PCCSでは有彩色を12トーンに分け、ペール（淡い）・ビビッド（あざやか）などそれぞれ固有のイメージを持つ。',
-    level: '頻出',
+    level: '重要',
     relatedTerms: ['pccs'],
   },
   'bunko-hansha': {
@@ -52,7 +52,7 @@ export const glossary: Record<string, Term> = {
     id: 'kondoshoku',
     term: '混同色',
     explanation: 'ある色覚タイプの人にとって、本来は別の色なのに似て見えて区別しにくい色の組み合わせ。CUDOの解説によれば、P型・D型では赤系と緑系が見分けにくいことがある。',
-    level: '頻出',
+    level: '重要',
     relatedTerms: ['kondoshoku-sen', 'kondoshoku-center'],
   },
   'kondoshoku-sen': {
@@ -73,7 +73,7 @@ export const glossary: Record<string, Term> = {
     id: 'ishihara',
     term: '石原表（仮性同色表）',
     explanation: '色の見え方の違いがあるかを大まかに検出するスクリーニング用の検査表。日本眼科学会の解説によれば、これだけでは型を確定できず、型の判定にはアノマロスコープが必要とされる。',
-    level: '頻出',
+    level: '重要',
     relatedTerms: ['anomaloscope'],
   },
   'anomaloscope': {
@@ -87,14 +87,14 @@ export const glossary: Record<string, Term> = {
     id: 'hatching',
     term: 'ハッチング',
     explanation: '斜線・格子・ドットなどの模様で塗り分けることで、色だけに頼らず情報を区別できるようにする工夫。カラーユニバーサルデザインの基本テクニックの一つ。',
-    level: '頻出',
+    level: '重要',
     relatedTerms: ['meido-sa'],
   },
   'meido-sa': {
     id: 'meido-sa',
     term: '明度差（明度コントラスト）',
     explanation: '図と背景や隣り合う色の、明るさの差。色相が分かりにくくても明るさの差は手がかりとして残りやすいため、色のUDで最も効果的とされる工夫。',
-    level: '頻出',
+    level: '重要',
     relatedTerms: ['hatching'],
   },
   'pictogram': {
@@ -108,14 +108,14 @@ export const glossary: Record<string, Term> = {
     id: 'keito-shikimei',
     term: '系統色名',
     explanation: '基本色名（赤・黄・緑・青・白・黒など）に「明るい」「うすい」「こい」などの修飾語を付けて、色をある程度正確に表す色名（例：明るい赤）。だれが見てもおおよその色がわかる。',
-    level: '頻出',
+    level: '重要',
     relatedTerms: ['kanyo-shikimei'],
   },
   'kanyo-shikimei': {
     id: 'kanyo-shikimei',
     term: '慣用色名',
     explanation: '桜色・珊瑚色のように、慣用的に使われ、多くの人が色を思い浮かべられる色名。風情を伝えるのは得意だが、正確な色の指定には向かない。',
-    level: '頻出',
+    level: '重要',
     relatedTerms: ['keito-shikimei'],
   },
 };

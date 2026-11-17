@@ -310,7 +310,7 @@ function ModulePage({ id, navigate, onQuizComplete }: { id: string; navigate: (r
 
 function GlossaryPage({ navigate }: { navigate: (r: Route) => void }) {
   const groups = useMemo(() => {
-    const order: Term['level'][] = ['基礎', '頻出', '応用'];
+    const order: Term['level'][] = ['基礎', '重要', '応用'];
     const byLevel: Record<string, Term[]> = {};
     for (const k of Object.keys(glossary)) { const t = glossary[k]; (byLevel[t.level] ||= []).push(t); }
     return order.filter((l) => byLevel[l]).map((l) => ({ level: l, items: byLevel[l] }));
@@ -318,7 +318,7 @@ function GlossaryPage({ navigate }: { navigate: (r: Route) => void }) {
   return (
     <div className="glossary">
       <h1>用語集</h1>
-      <p className="page-lead">色彩検定UC級でよく出る用語を、やさしいことばでまとめました。色覚や眼に関する用語は、CUDO・日本眼科学会・日本遺伝学会などの解説に基づいています。</p>
+      <p className="page-lead">色彩検定UC級の範囲の用語を、やさしいことばでまとめました。色覚や眼に関する用語は、CUDO・日本眼科学会・日本遺伝学会などの解説に基づいています。</p>
       {groups.map((g) => (
         <section key={g.level}>
           <h2>{g.level}</h2>

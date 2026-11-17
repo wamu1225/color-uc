@@ -192,11 +192,11 @@ for (const mod of modules) {
 
 // ── 用語集 ──
 const glossaryItemsHtml = Object.values(glossary).map((t) => `<div style="margin-bottom:14px;padding-bottom:14px;border-bottom:1px solid #eee"><strong style="font-size:1rem;color:#185647">${esc(t.term)}</strong><p style="margin:6px 0 0;color:#444">${esc(t.explanation)}</p></div>`).join('\n');
-writePage('glossary', `用語集 | ${SITE_NAME}`, '色彩検定UC級の頻出用語をやさしく解説。色覚タイプ・混同色・PCCS・ハッチング・明度差などUDの用語を、CUDO・日本眼科学会などの解説に基づいて整理。',
+writePage('glossary', `用語集 | ${SITE_NAME}`, '色彩検定UC級の範囲の用語をやさしく解説。色覚タイプ・混同色・PCCS・ハッチング・明度差などUDの用語を、CUDO・日本眼科学会などの解説に基づいて整理。',
   `${banner}${articleOpen}
   <nav style="margin-bottom:14px"><a href="${BASE}/" style="color:#1f6f5c;text-decoration:none">← ホームへ戻る</a></nav>
   <h1 style="font-size:1.6rem;font-weight:700;border-bottom:2px solid #1f6f5c;padding-bottom:8px;margin-bottom:18px">用語集</h1>
-  <p style="color:#4f5953;margin-bottom:20px">色彩検定UC級でよく出る用語を、初学者向けにやさしく解説します。色覚や眼に関する用語はCUDO・日本眼科学会・日本遺伝学会などの解説に基づいています。</p>
+  <p style="color:#4f5953;margin-bottom:20px">色彩検定UC級の範囲の用語を、初学者向けにやさしく解説します。色覚や眼に関する用語はCUDO・日本眼科学会・日本遺伝学会などの解説に基づいています。</p>
   ${glossaryItemsHtml}
   ${disclaimer}
 </article>`,
