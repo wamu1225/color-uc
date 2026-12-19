@@ -347,7 +347,7 @@ function GlossaryPage({ navigate }: { navigate: (r: Route) => void }) {
 }
 
 function GuidePage({ navigate }: { navigate: (r: Route) => void }) {
-  const s = EXAM_CONFIG.schedule2026;
+  const s = EXAM_CONFIG.schedule;
   return (
     <div className="guide">
       <h1>色彩検定UC級 試験ガイド</h1>
@@ -361,7 +361,7 @@ function GuidePage({ navigate }: { navigate: (r: Route) => void }) {
         <tr><th>受験資格</th><td>{EXAM_CONFIG.eligibility}</td></tr>
         <tr><th>実施時期</th><td>{EXAM_CONFIG.frequency}。夏期＝{EXAM_CONFIG.summerMonth}月、冬期＝{EXAM_CONFIG.winterMonth}月</td></tr>
       </tbody></table></div>
-      <h2>2026年度の日程</h2>
+      <h2>{EXAM_CONFIG.scheduleYear}の日程</h2>
       <div className="table-wrap"><table>
         <thead><tr><th></th><th>試験日</th><th>申込期間</th></tr></thead>
         <tbody>
@@ -371,7 +371,7 @@ function GuidePage({ navigate }: { navigate: (r: Route) => void }) {
       </table></div>
       <h2>学習の進め方</h2>
       <p>UC級は「色のユニバーサルデザイン」が主題です。色の見えるしくみや色覚タイプ、加齢による見え方を理解し、明度差・色名併記・模様などで「だれにでも伝わる配色」を学びます。色の三属性やPCCSなどの共通基礎は、<a href="https://study-apps.com/color-g3/" target="_blank" rel="noopener noreferrer">色彩検定3級の学習ノート</a>でも扱っています。</p>
-      <p className="notice">※本サイトは個人が運営する学習支援サイトであり、{EXAM_CONFIG.organizer}の公式サイトではありません。最新かつ正確な試験情報は公式サイトでご確認ください。</p>
+      <p className="notice">※本サイトは個人が運営する学習支援サイトであり、{EXAM_CONFIG.organizer}の公式サイトではありません。最新かつ正確な試験情報は<a href="https://www.aft.or.jp/exam-orders" target="_blank" rel="noopener noreferrer">色彩検定協会の受検案内</a>でご確認ください。</p>
       <p className="back"><a className="btn" href={hrefFor({ view: 'home' })} onClick={(e) => { e.preventDefault(); navigate({ view: 'home' }); }}>← ホームへ戻る</a></p>
     </div>
   );
