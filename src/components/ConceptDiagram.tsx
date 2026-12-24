@@ -567,7 +567,7 @@ function hsl(h: number, s: number, l: number) {
 }
 const NAME_ROWS: { base: string; hue: number; variants: { label: string; s: number; l: number }[] }[] = [
   { base: '赤', hue: 5, variants: [{ label: '明るい赤', s: 78, l: 62 }, { label: '赤', s: 72, l: 45 }, { label: 'こい赤', s: 75, l: 28 }] },
-  { base: '緑', hue: 145, variants: [{ label: 'うすい緑', s: 45, l: 72 }, { label: '緑', s: 55, l: 40 }, { label: 'こい緑みの青', s: 55, l: 25 }] },
+  { base: '緑', hue: 145, variants: [{ label: 'うすい緑', s: 45, l: 72 }, { label: '緑', s: 55, l: 40 }, { label: 'こい緑', s: 55, l: 25 }] },
 ];
 function NameModifiers() {
   const W = 460, rowH = 128, top = 26;
@@ -575,7 +575,7 @@ function NameModifiers() {
   const swW = 104, gap = 16, startX = 20, swH = 56;
   return (
     <Figure
-      label="基本色名に「明るい」「うすい」「こい」などの修飾語を付けると、明度・彩度がどちらへ動くかを示した模式です。実際の系統色名は基準となる修飾語の使い方が細かく定められていますが、ここでは効きめの方向（明るい＝明度が上がる、こい＝明度が下がり彩度が保たれる、うすい＝彩度が下がる）を示しています。JIS慣用色名などの正確な規定値を再現したものではありません。"
+      label="基本色名に「明るい」「うすい」「こい」などの修飾語を付けると、明度・彩度がどちらへ動くかを示した模式です。実際の系統色名は基準となる修飾語の使い方が細かく定められていますが、ここでは効きめの方向（明るい＝明度が上がる、こい＝明度が下がり彩度が保たれる、うすい＝明度が上がり彩度が下がる）を示しています。JIS慣用色名などの正確な規定値を再現したものではありません。"
       max={460}
     >
       <svg viewBox={`0 0 ${W} ${H}`} width="100%" role="img" aria-label="系統色名の修飾語が明度・彩度を動かす方向を示した模式図">
