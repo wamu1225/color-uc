@@ -100,7 +100,7 @@ export const glossary: Record<string, Term> = {
   'pictogram': {
     id: 'pictogram',
     term: 'ピクトグラム',
-    explanation: 'トイレ・非常口などを絵で表した記号。言葉が分からない人にも伝わる、視覚情報のユニバーサルデザインの代表例。色と形の両方で意味を伝える。',
+    explanation: 'トイレ・非常口などを絵で表した記号。言葉が分からない人にも伝わる、視覚情報のユニバーサルデザインの代表例。非常口の表示のように、色と形の両方で意味を伝えるものもある。',
     level: '基礎',
     relatedTerms: [],
   },
