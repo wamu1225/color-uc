@@ -44,7 +44,7 @@ export const glossary: Record<string, Term> = {
   'suitai': {
     id: 'suitai',
     term: '錐体（すいたい）',
-    explanation: '網膜にある視細胞のうち、明るい所ではたらき、色を感じるもの。感じやすい波長の違いでL（長波長・赤寄り）・M（中波長・緑寄り）・S（短波長・青寄り）の3種類がある。',
+    explanation: '網膜にある視細胞のうち、明るい所ではたらき、色を感じるもの。一般的な色覚では、感じやすい波長の違いでL（長波長・赤寄り）・M（中波長・緑寄り）・S（短波長・青寄り）の3種類がある。',
     level: '基礎',
     relatedTerms: ['kantai'],
   },
@@ -93,7 +93,7 @@ export const glossary: Record<string, Term> = {
   'meido-sa': {
     id: 'meido-sa',
     term: '明度差（明度コントラスト）',
-    explanation: '図と背景や隣り合う色の、明るさの差。色相が分かりにくくても明るさの差は手がかりとして残りやすいため、色のUDで最も効果的とされる工夫。',
+    explanation: '図と背景や隣り合う色の、明るさの差。色相が分かりにくくても明るさの差は手がかりとして残りやすいため、色のUDの要になる工夫。',
     level: '重要',
     relatedTerms: ['hatching'],
   },
